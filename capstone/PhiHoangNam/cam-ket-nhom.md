@@ -30,9 +30,8 @@ Lịch dưới đây là kế hoạch cho bài tập, không mô tả một lị
 
 | Buổi định kỳ — giờ Việt Nam | Việc chính |
 |---|---|
-| Thứ Ba, 20:00–21:00 | Đọc và kiểm tra nguồn; cập nhật báo cáo. |
-| Thứ Năm, 20:00–21:00 | Rà vai trò, kiểm soát và phép tính. |
-| Chủ nhật, 09:00–09:30 | Kiểm tra phiên bản, chạy kiểm tra nộp bài và ôn trình bày. |
+| Thứ 2, 11:00 - 23:00 | Đọc và kiểm tra nguồn; cập nhật báo cáo. Kiểm tra phiên bản, chạy kiểm tra nộp bài và ôn trình bày. Rà vai trò, kiểm soát và phép tính.  |
+
 
 ## Lưu trữ và nguyên tắc làm việc
 
